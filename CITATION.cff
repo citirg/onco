@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use ONCO or these experiments, please cite the paper below."
+title: "Orangutan Nest-Circling Optimizer (ONCO) for Multilayer Perceptron Optimization in IoT Traffic Classification and Attack Detection Using the RT-IoT2022 Dataset"
+type: software
+license: MIT
+repository-code: "https://github.com/citirg/onco"
+authors: &authors
+  - given-names: Ameta
+    family-names: Noveolyn
+    affiliation: Telkom University
+  - given-names: Atalah Fairuz Javier
+    family-names: Subkhan
+    affiliation: Telkom University
+  - given-names: Fajril Ikhsan
+    family-names: Ramadhan
+    affiliation: Telkom University
+  - given-names: Mikal
+    family-names: Arrezik
+    affiliation: Telkom University
+  - given-names: Muhammad Radithya
+    family-names: Naufal
+    affiliation: Telkom University
+  - given-names: Sreenivasulu
+    family-names: Gajula
+    affiliation: Fidelity Investments
+  - given-names: Aji Gautama
+    family-names: Putrada
+    affiliation: Telkom University
+  - given-names: Andi Shafiradyah
+    family-names: Kurniasari
+    affiliation: Telkom University
+  - given-names: Gian Maxmillian
+    family-names: Firdaus
+    affiliation: Telkom University
+preferred-citation:
+  type: article
+  title: "Orangutan Nest-Circling Optimizer (ONCO) for Multilayer Perceptron Optimization in IoT Traffic Classification and Attack Detection Using the RT-IoT2022 Dataset"
+  authors: *authors
+  journal: "International Journal on Information and Communication Technology (IJoICT)"
+  year: 2026
+  status: submitted
